@@ -1,0 +1,4 @@
+Tree mean accuracy, macro F1: [0.95333333 0.95311511] errors: 7
+Forest mean accuracy, macro F1: [0.94666667 0.94643174] errors: 8
+AdaBoost mean accuracy, macro F1: [0.96       0.95979849] errors: 6
+GradientBoosting mean accuracy, macro F1: [0.95333333 0.95311511] errors: 7

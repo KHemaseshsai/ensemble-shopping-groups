@@ -1,0 +1,19 @@
+K-means noise 0 ARI vs K-means 1.0
+K-means group 0 size 11 mean [   9.90909091 5828.63636364]
+K-means group 1 size 10 mean [  17.2 2979.3]
+K-means group 2 size 9 mean [   3.11111111 1103.22222222]
+Ward noise 0 ARI vs K-means 1.0
+Ward group 0 size 11 mean [   9.90909091 5828.63636364]
+Ward group 1 size 9 mean [   3.11111111 1103.22222222]
+Ward group 2 size 10 mean [  17.2 2979.3]
+DBSCAN 0.45 noise 3 ARI vs K-means 0.8367053706652169
+DBSCAN 0.45 group 0 size 9 mean [   3.11111111 1103.22222222]
+DBSCAN 0.45 group 1 size 9 mean [   9.55555556 5479.44444444]
+DBSCAN 0.45 group 2 size 9 mean [  16.88888889 3254.77777778]
+DBSCAN 0.20 noise 4 ARI vs K-means 0.6766586028408093
+DBSCAN 0.20 group 0 size 5 mean [  3.2 917.8]
+DBSCAN 0.20 group 1 size 3 mean [   3.66666667 1532.        ]
+DBSCAN 0.20 group 2 size 9 mean [   9.55555556 5479.44444444]
+DBSCAN 0.20 group 3 size 9 mean [  16.88888889 3254.77777778]
+1 PCs retained variance 0.64497576118568 standardized MSE 0.35502423881432016
+2 PCs retained variance 1.0 standardized MSE 4.952247987208221e-33
